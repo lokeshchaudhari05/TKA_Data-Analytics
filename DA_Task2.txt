@@ -1,0 +1,113 @@
+RANGE :
+
+1. Find the range of: 10, 20, 30, 40, 50.
+   
+   Range = Maximum Value - Minimum Value
+         = 50 - 10
+         = 40
+2. Find the range of: 12, 18, 25, 32, 45, 60.
+   
+   Range = Max Value - Min Value
+         = 60 - 12
+         = 48
+
+
+MEAN :
+
+1. Find the mean of: 10, 20, 30, 40, 50.
+
+           Sum of all observations
+   Mean = -------------------------
+             No Of Observations
+        
+        = 75
+
+2. Find the mean of: 12, 15, 18, 20, 25.
+
+   Mean = 45
+
+
+POPULATION VARIENCE :
+
+1. Find the population variance of: 2, 4, 6, 8, 10.
+
+   Mean = 15
+                          445
+   Popultion Variation = ----- = 89
+                           5
+
+2. Find the population variance of: 5, 5, 10, 10.
+
+   Mean = 15
+                          250
+   Population Varience = ----- = 50
+                           5
+
+
+SAMPLE VARIENCE :
+
+1. Find the sample variance of: 2, 4, 6, 8, 10.
+
+   Mean = 15
+                      445
+   Sample Varience = ----- = 111.25
+                       4
+
+2. Find the sample variance of: 5, 10, 15, 20.
+
+   Mean = 12.5
+                      125
+   Sample Varience = ------ = 41.666
+                        3
+
+
+Population Standard Deviation :
+ 
+1. Find the population standard deviation of: 2, 4, 6, 8, 10.
+    
+   Mean = 15
+   Population Varience = 89
+   Population standard deviation = [Square root of (89)] = 9.43
+
+2. Find the population standard deviation of: 5, 10, 15, 20.
+
+   Mean = 12.5
+   Population Deviation = 31.25
+   Population Standard Deviation = [Square root of (31.25)] = 5.59
+
+SAMPLE STANDARD DEVIATION :
+
+1. Find the sample standard deviation of: 2, 4, 6, 8, 10.
+
+   Mean = 15
+   S.V = 111.25
+   S.S.D = [Square Root of(111.25)] = 10.54
+
+2. Find the sample standard deviation of: 5, 10, 15, 20.
+
+   Mean = 12.5
+   S.V = 41.666
+   S.S.D = [Square root of(41.666)] = 6.454
+
+
+INTERQUARTILE RANGE :
+
+1. Find the IQR of: 2, 4, 6, 8, 10, 12, 14.
+
+   Lower Half = 2, 4, 6
+   Upper Half = 10, 12, 14
+
+   IQR = Q3 - Q1 = 12 - 4 = 8
+
+2. Find the IQR of: 5, 10, 15, 20, 25, 30, 35, 40.
+
+   Lower Half = 5, 10, 15, 20
+   Upper Half = 25, 30, 35, 40
+
+   Q1 =  10 + 15  = 12.5   
+        ---------
+            2 
+   Q3 = 30 + 35  = 32.5
+       ---------
+           2
+    IQR = Q3 - Q1 = 20
